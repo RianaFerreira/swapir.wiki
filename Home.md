@@ -1,5 +1,5 @@
 ## swapir
-A ruby wrapper for the Star Wars Api
+A ruby wrapper for the [Star Wars Api](https://swapi.co/documentation)
 
 ## Documentation
 * [Usage](https://github.com/RianaFerreira/swapir/wiki/Usage)
