@@ -8,6 +8,23 @@
 
 Example:
 ```
-search_people("yoda")
+Swapir.search_people("yoda")
 ```
 
+The response will be an Array collection of hashes, with the following keys: 
+* name
+* height
+* mass
+* hair_color
+* skin_color
+* eye_color
+* birth_year
+* gender
+* homeworld
+* films
+* species
+* vehicles
+* starships
+* created
+* edited
+* url
