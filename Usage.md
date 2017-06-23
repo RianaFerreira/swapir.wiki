@@ -1,1 +1,1 @@
-In the beginning
+I'm going to add some links to the fantastic resources I found while learning to build this gem.
