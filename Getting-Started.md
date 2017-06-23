@@ -9,7 +9,7 @@ The Star Wars Api exposes the following resources for you to interrogate:
 * vehicles
 
 ## The Swapir class has a public interface
-* Retrieve a collection of resources
+* [Retrieve a collection of resources](https://github.com/RianaFerreira/swapir/wiki/Retrieve-a-collection-of-resources)
 * Search for a resource by name
 * Get information for a specific resource
 
