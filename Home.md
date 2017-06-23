@@ -9,4 +9,6 @@ A ruby wrapper for the [Star Wars Api](https://swapi.co/documentation)
 ## Resources
 * [SWAPI](https://swapi.co/)
 * [RubyGems](http://guides.rubygems.org/make-your-own-gem/)
+* [json gem](https://github.com/flori/json)
+* [rest-client gem](https://github.com/rest-client/rest-client)
 
