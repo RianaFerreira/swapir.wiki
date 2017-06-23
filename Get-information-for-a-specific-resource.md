@@ -14,3 +14,20 @@ Example:
 ```
 Swapir.find_person(20)
 ```
+The response will be a Hash, with the following keys: 
+* name
+* height
+* mass
+* hair_color
+* skin_color
+* eye_color
+* birth_year
+* gender
+* homeworld
+* films
+* species
+* vehicles
+* starships
+* created
+* edited
+* url
