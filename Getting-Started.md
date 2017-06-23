@@ -11,4 +11,4 @@ The Star Wars Api exposes the following resources for you to interrogate:
 ## The Swapir class public interface
 * [Retrieve a collection of resources](https://github.com/RianaFerreira/swapir/wiki/Retrieve-a-collection-of-resources)
 * [Search for a resource by name](https://github.com/RianaFerreira/swapir/wiki/Search-for-a-resource-by-name)
-* Get information for a specific resource
+* [Get information for a specific resource](https://github.com/RianaFerreira/swapir/wiki/Get-information-for-a-specific-resource)
