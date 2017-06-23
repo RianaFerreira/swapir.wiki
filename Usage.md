@@ -1,1 +1,1 @@
-I'm going to add some links to the fantastic resources I found while learning to build this gem.
+I'll be updating this page as I integrate this gem with my next Rails5 app.
