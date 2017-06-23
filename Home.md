@@ -4,7 +4,7 @@ A ruby wrapper for the [Star Wars Api](https://swapi.co/documentation)
 ## Documentation
 * [Usage](https://github.com/RianaFerreira/swapir/wiki/Usage)
 * [Getting started](https://github.com/RianaFerreira/swapir/wiki/Getting-Started)
-* [Helpful link](https://github.com/RianaFerreira/swapir/wiki/Helpful-Links)
+* [Helpful links](https://github.com/RianaFerreira/swapir/wiki/Helpful-Links)
 
 ## Resources
 * [SWAPI](https://swapi.co/)
