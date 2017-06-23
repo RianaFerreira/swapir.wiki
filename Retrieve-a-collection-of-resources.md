@@ -15,6 +15,7 @@ Swapir.get_all_people()
 The response will be an Array collection of hashes, with the following keys: 
 * name
 * height
+* mass
 * hair_color
 * skin_color
 * eye_color
